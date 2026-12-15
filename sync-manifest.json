@@ -3,37 +3,35 @@
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
   "deviceId": "dev-46a7ff99-29df-4dc5-b269-3ca66211b001",
-  "lastSuccessfulSync": "2026-12-15T04:13:54.153Z",
-  "localVersion": 1,
-  "remoteVersion": 1,
+  "lastSuccessfulSync": "2026-12-15T04:15:00.915Z",
+  "localVersion": 2,
+  "remoteVersion": 2,
   "syncStatus": "synced",
   "pendingChanges": [],
   "tombstones": [],
   "diff": {
-    "createdCount": 6,
-    "updatedCount": 1,
+    "createdCount": 0,
+    "updatedCount": 6,
     "deletedCount": 0,
-    "createdSample": [
+    "createdSample": [],
+    "updatedSample": [
       "Learning-Path/README.md",
       "Learning-Path/progress.json",
       "Learning-Path/assessment-history.json",
-      "Problem-Solving/README.md",
       "Practice/Notes.md",
+      "README.md",
       "manifest.json"
-    ],
-    "updatedSample": [
-      "README.md"
     ],
     "deletedSample": []
   },
   "conflict": null,
   "fileHashes": {
-    "Learning-Path/README.md": "6edad1a41d72e0be74bb4e12eba769b2b2e666a6",
-    "Learning-Path/progress.json": "bc154524d6f7640bbe52828f1222c30a70a24fd5",
-    "Learning-Path/assessment-history.json": "41cf23938a77116f3e1a654b24a2eabe3acc41c2",
+    "Learning-Path/README.md": "d80a2ba77e20ff5a4e870b267f46092fd313788f",
+    "Learning-Path/progress.json": "a6e5961316b2575117a8e2bdb680f57cd7622ba6",
+    "Learning-Path/assessment-history.json": "d02ee4cbe1f5bff7ff5ca157ceb013dd783c0ff1",
     "Problem-Solving/README.md": "b840a521ebd1e195ed7745b6a9cf0ad7037da4e3",
-    "Practice/Notes.md": "a8fa058330e3c480988d65dcf0421ded092c7d38",
-    "README.md": "827d4fac89f0cbb6e59a405a6c4d6987d518cb6b",
-    "manifest.json": "403b126408896c190845eb9535b37259767b41aa"
+    "Practice/Notes.md": "9351e75960a86d4e5bb43cb36f446b977fc42604",
+    "README.md": "dfcbf6e85afe09f30783a6c68844f7f6ef5a6fc9",
+    "manifest.json": "c6f61082ec8b4b15a176b0159e1215d75d68c40c"
   }
 }
