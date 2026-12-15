@@ -3,12 +3,12 @@
 - **Completed Topics**: 0 / 68 (0%)
 - **Remaining Topics**: 68
 - **Quizzes Attempted**: 0
-- **Coding Exams Attempted**: 0
-- **Last Updated**: 2026-12-15T04:14:58.930Z
+- **Coding Exams Attempted**: 4
+- **Last Updated**: 2026-12-15T04:25:30.680Z
 
 | # | Topic | Status | Quiz Best (Attempts/Passes) | Coding Exams | Date |
 |---|-------|--------|-----------------------------|--------------|------|
-| 01 | choosing-a-language | Remaining | 0/6 (0 try, 0 pass) | 0/1 cleared (0 try) | - |
+| 01 | choosing-a-language | In Progress | 0/6 (0 try, 0 pass) | 0/1 cleared (4 try) | 2026-12-15 |
 | 02 | syntax-basics | Remaining | 0/6 (0 try, 0 pass) | 0/1 cleared (0 try) | - |
 | 03 | keywords-identifiers | Remaining | 0/6 (0 try, 0 pass) | 0/1 cleared (0 try) | - |
 | 04 | data-type-string | Remaining | 0/6 (0 try, 0 pass) | 0/1 cleared (0 try) | - |

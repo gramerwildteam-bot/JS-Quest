@@ -2,12 +2,12 @@
 
 > **JavaScript: Programming with Problem Solving** · Release `v2026.12.02` (2026.12.02)
 
-- **Learner**: JS Quest Learner
+- **Learner**: Sumon
 - **Level & XP**: Level 0 (0 XP · Topics 0 XP · Problems 0 XP)
 - **Curriculum Progress**: 0 / 68 topics (0%)
 - **Problems Solved**: 0 / 999 (Easy 0/333 · Medium 0/333 · Hard 0/333)
 - **Practice Modules**: 0 · **Study Notes**: 0
-- **Last Synced**: 2026-12-15T04:14:58.930Z
+- **Last Synced**: 2026-12-15T04:25:30.680Z
 
 ## Repository Structure
 - `Learning-Path/` — Complete curriculum journey, quiz & coding exam scores, and append-only assessment history

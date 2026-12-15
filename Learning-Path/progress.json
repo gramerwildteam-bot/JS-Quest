@@ -2,14 +2,14 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "exportedAt": "2026-12-15T04:14:58.930Z",
+  "exportedAt": "2026-12-15T04:25:30.680Z",
   "summary": {
     "totalTopics": 68,
     "completedCount": 0,
     "remainingCount": 68,
     "completionPercent": 0,
     "totalQuizzesTaken": 0,
-    "totalExamsTaken": 0,
+    "totalExamsTaken": 4,
     "solvedProblemsCount": 0
   },
   "completedLessons": [],
@@ -84,7 +84,24 @@
     "err-problem-solving"
   ],
   "solvedProblems": [],
-  "topicProgress": {},
+  "topicProgress": {
+    "choosing-a-language": {
+      "examAttempts": 4,
+      "examPassCount": 0,
+      "passedExamIds": [],
+      "examResults": {
+        "choosing-a-language-exam-1": {
+          "passed": false,
+          "passedCount": 0,
+          "totalCount": 1,
+          "updatedAt": "2026-12-15T04:15:49.385Z"
+        }
+      },
+      "completed": false,
+      "completedAt": null,
+      "updatedAt": "2026-12-15T04:15:49.385Z"
+    }
+  },
   "topics": [
     {
       "order": 1,
@@ -98,11 +115,18 @@
       "quizTotal": 6,
       "bestQuizScore": 0,
       "quizPassed": false,
-      "examAttempts": 0,
+      "examAttempts": 4,
       "examPassCount": 0,
       "passedExamIds": [],
-      "examResults": {},
-      "updatedAt": null
+      "examResults": {
+        "choosing-a-language-exam-1": {
+          "passed": false,
+          "passedCount": 0,
+          "totalCount": 1,
+          "updatedAt": "2026-12-15T04:15:49.385Z"
+        }
+      },
+      "updatedAt": "2026-12-15T04:15:49.385Z"
     },
     {
       "order": 2,
@@ -1312,8 +1336,10 @@
     }
   ],
   "missionProgress": {},
-  "lessonDrafts": {},
-  "lastActiveTopicId": null,
+  "lessonDrafts": {
+    "lesson:choosing-a-language:guided": "const goal = \"Problem Solving with JavaScript\";\n// Log goal below\n"
+  },
+  "lastActiveTopicId": "choosing-a-language",
   "gamification": {
     "xp": 0,
     "topicXp": 0,
@@ -1341,7 +1367,7 @@
       "completedAt": null
     }
   },
-  "learnerDisplayName": "JS Quest Learner",
+  "learnerDisplayName": "Sumon",
   "preferences": {
     "language": "en",
     "theme": "dark",

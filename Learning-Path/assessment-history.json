@@ -1,7 +1,56 @@
 {
   "app": "JS Quest",
   "appendOnly": true,
-  "totalEntries": 0,
-  "updatedAt": "2026-12-15T04:14:58.930Z",
-  "history": []
+  "totalEntries": 4,
+  "updatedAt": "2026-12-15T04:25:30.680Z",
+  "history": [
+    {
+      "id": "hist_ebe4db75-e187-46c5-951a-6a7268fa8113",
+      "type": "exam",
+      "topicId": "choosing-a-language",
+      "examId": "choosing-a-language-exam-1",
+      "attemptNumber": 1,
+      "obtainedMarks": 0,
+      "totalMarks": 1,
+      "passed": false,
+      "durationMs": 1,
+      "timestamp": "2026-12-15T04:15:46.756Z"
+    },
+    {
+      "id": "hist_100732b6-a697-4db1-939c-e5598812bac0",
+      "type": "exam",
+      "topicId": "choosing-a-language",
+      "examId": "choosing-a-language-exam-1",
+      "attemptNumber": 2,
+      "obtainedMarks": 0,
+      "totalMarks": 1,
+      "passed": false,
+      "durationMs": 3,
+      "timestamp": "2026-12-15T04:15:48.580Z"
+    },
+    {
+      "id": "hist_934dc001-6891-4ca9-b8b7-d6481fc97d18",
+      "type": "exam",
+      "topicId": "choosing-a-language",
+      "examId": "choosing-a-language-exam-1",
+      "attemptNumber": 3,
+      "obtainedMarks": 0,
+      "totalMarks": 1,
+      "passed": false,
+      "durationMs": 1,
+      "timestamp": "2026-12-15T04:15:49.154Z"
+    },
+    {
+      "id": "hist_ad4158d2-8d32-433c-a90a-4ba06165ef19",
+      "type": "exam",
+      "topicId": "choosing-a-language",
+      "examId": "choosing-a-language-exam-1",
+      "attemptNumber": 4,
+      "obtainedMarks": 0,
+      "totalMarks": 1,
+      "passed": false,
+      "durationMs": 1,
+      "timestamp": "2026-12-15T04:15:49.385Z"
+    }
+  ]
 }

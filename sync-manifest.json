@@ -3,9 +3,9 @@
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
   "deviceId": "dev-46a7ff99-29df-4dc5-b269-3ca66211b001",
-  "lastSuccessfulSync": "2026-12-15T04:15:00.915Z",
-  "localVersion": 2,
-  "remoteVersion": 2,
+  "lastSuccessfulSync": "2026-12-15T04:25:33.027Z",
+  "localVersion": 6,
+  "remoteVersion": 3,
   "syncStatus": "synced",
   "pendingChanges": [],
   "tombstones": [],
@@ -26,12 +26,12 @@
   },
   "conflict": null,
   "fileHashes": {
-    "Learning-Path/README.md": "d80a2ba77e20ff5a4e870b267f46092fd313788f",
-    "Learning-Path/progress.json": "a6e5961316b2575117a8e2bdb680f57cd7622ba6",
-    "Learning-Path/assessment-history.json": "d02ee4cbe1f5bff7ff5ca157ceb013dd783c0ff1",
+    "Learning-Path/README.md": "265c85641825ae14b30a0251393b0df65b902802",
+    "Learning-Path/progress.json": "054e250877cdd598123691fabb988b846276e363",
+    "Learning-Path/assessment-history.json": "3dca61e4269b46f5c91f3bb67a21acd2e791a566",
     "Problem-Solving/README.md": "b840a521ebd1e195ed7745b6a9cf0ad7037da4e3",
-    "Practice/Notes.md": "9351e75960a86d4e5bb43cb36f446b977fc42604",
-    "README.md": "dfcbf6e85afe09f30783a6c68844f7f6ef5a6fc9",
-    "manifest.json": "c6f61082ec8b4b15a176b0159e1215d75d68c40c"
+    "Practice/Notes.md": "7b534554cdd2b17cf4b4eca99d64f98d6461e864",
+    "README.md": "2c3cac8ff56616d27f589c870a4e5cbad40a2dd7",
+    "manifest.json": "5f0927e43fc245db590c4b4814289d7aaf1b6bf5"
   }
 }
